@@ -23,7 +23,7 @@ Answer: commit
 
 
 Question 8Create another file called fourth.txt
-Answer: echo. fourth. txt.
+Answer: echo. fourth.txt.
 
 Question 9 Add fourth.txt to the staging area
 Answer: git add fourth.txt
@@ -35,7 +35,7 @@ Question 11 Remove the third.txt file.
 Answer: git rm third.txt
 
 Question 12 Add this change to the staging area. (Using the command "git add . "
-Answer: git
+Answer: git add .
 
 Question 13 Commit with the message "removing third.txt".
 Answer:git commit -m "removing third.txt".
